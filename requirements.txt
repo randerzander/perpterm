@@ -1,0 +1,7 @@
+# PerpTerm - Perplexity Terminal Client
+# Requirements file
+
+rich>=14.2.0
+textual>=7.0.1
+httpx>=0.27.0
+python-dotenv>=1.2.1
